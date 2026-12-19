@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" role="img" aria-labelledby="t d">
 <title id="t">Tinycap downloads</title>
-<desc id="d">Tinycap downloads: 231 downloads and 135 in-app updates in total as of 2026-12-18. Per release: v0.1.0 8 downloads, 0 updates; v0.2.0 2 downloads, 0 updates; v0.3.0 5 downloads, 0 updates; v0.4.0 17 downloads, 3 updates; v0.5.0 26 downloads, 7 updates; v0.6.0 9 downloads, 7 updates; v0.7.0 2 downloads, 5 updates; v0.7.1 17 downloads, 5 updates; v0.7.2 3 downloads, 14 updates; v0.7.3 142 downloads, 94 updates.</desc>
+<desc id="d">Tinycap downloads: 232 downloads and 138 in-app updates in total as of 2026-12-19. Per release: v0.1.0 8 downloads, 0 updates; v0.2.0 2 downloads, 0 updates; v0.3.0 5 downloads, 0 updates; v0.4.0 17 downloads, 3 updates; v0.5.0 26 downloads, 7 updates; v0.6.0 9 downloads, 7 updates; v0.7.0 2 downloads, 5 updates; v0.7.1 17 downloads, 5 updates; v0.7.2 3 downloads, 14 updates; v0.7.3 143 downloads, 97 updates.</desc>
 <style>
   .surface { fill: #fcfcfb; }
   .title { fill: #0b0b0b; font: 600 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
@@ -39,14 +39,14 @@
 <text class="tick" x="48" y="115.5" text-anchor="end">300</text>
 <line class="grid" x1="56" x2="724" y1="74.0" y2="74.0"/>
 <text class="tick" x="48" y="78.0" text-anchor="end">400</text>
-<polyline class="s1l" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="56.0,199.6 71.3,199.6 86.7,197.0 102.0,195.1 117.3,193.2 132.7,191.0 148.0,189.9 163.3,189.1 178.7,188.4 194.0,187.6 209.3,186.5 224.7,185.0 240.0,184.2 255.3,184.2 270.7,184.2 286.0,183.9 301.3,182.8 316.7,182.0 332.0,181.2 347.3,180.9 362.7,179.4 378.0,179.4 393.3,177.1 408.7,174.9 424.0,172.6 439.3,170.4 454.7,165.5 470.0,164.4 485.3,162.9 500.7,160.6 516.0,156.9 531.3,154.6 546.7,153.5 562.0,151.2 577.3,149.4 592.7,149.0 608.0,146.8 623.3,141.9 638.7,138.9 654.0,137.4"/>
-<circle class="s1 ring" stroke-width="2" cx="654.0" cy="137.4" r="4.5"/>
-<polyline class="s2l" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="56.0,218.0 71.3,217.2 86.7,215.4 102.0,212.4 117.3,211.6 132.7,209.8 148.0,207.9 163.3,206.0 178.7,204.1 194.0,203.4 209.3,201.5 224.7,200.8 240.0,200.0 255.3,198.9 270.7,198.1 286.0,197.4 301.3,196.2 316.7,195.9 332.0,195.1 347.3,194.4 362.7,192.9 378.0,192.1 393.3,191.4 408.7,189.9 424.0,188.4 439.3,187.6 454.7,185.8 470.0,185.0 485.3,184.2 500.7,182.8 516.0,182.4 531.3,181.2 546.7,180.5 562.0,179.8 577.3,179.4 592.7,178.6 608.0,177.5 623.3,175.2 638.7,173.8 654.0,173.4"/>
-<circle class="s2 ring" stroke-width="2" cx="654.0" cy="173.4" r="4.5"/>
-<text class="value" x="664.0" y="141.4">231</text>
-<text class="value" x="664.0" y="177.4">135</text>
+<polyline class="s1l" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="56.0,199.6 71.0,199.6 85.9,197.0 100.8,195.1 115.8,193.2 130.8,191.0 145.7,189.9 160.7,189.1 175.6,188.4 190.6,187.6 205.5,186.5 220.4,185.0 235.4,184.2 250.3,184.2 265.3,184.2 280.2,183.9 295.2,182.8 310.1,182.0 325.1,181.2 340.1,180.9 355.0,179.4 369.9,179.4 384.9,177.1 399.9,174.9 414.8,172.6 429.8,170.4 444.7,165.5 459.6,164.4 474.6,162.9 489.6,160.6 504.5,156.9 519.5,154.6 534.4,153.5 549.4,151.2 564.3,149.4 579.2,149.0 594.2,146.8 609.1,141.9 624.1,138.9 639.0,137.4 654.0,137.0"/>
+<circle class="s1 ring" stroke-width="2" cx="654.0" cy="137.0" r="4.5"/>
+<polyline class="s2l" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="56.0,218.0 71.0,217.2 85.9,215.4 100.8,212.4 115.8,211.6 130.8,209.8 145.7,207.9 160.7,206.0 175.6,204.1 190.6,203.4 205.5,201.5 220.4,200.8 235.4,200.0 250.3,198.9 265.3,198.1 280.2,197.4 295.2,196.2 310.1,195.9 325.1,195.1 340.1,194.4 355.0,192.9 369.9,192.1 384.9,191.4 399.9,189.9 414.8,188.4 429.8,187.6 444.7,185.8 459.6,185.0 474.6,184.2 489.6,182.8 504.5,182.4 519.5,181.2 534.4,180.5 549.4,179.8 564.3,179.4 579.2,178.6 594.2,177.5 609.1,175.2 624.1,173.8 639.0,173.4 654.0,172.2"/>
+<circle class="s2 ring" stroke-width="2" cx="654.0" cy="172.2" r="4.5"/>
+<text class="value" x="664.0" y="141.0">232</text>
+<text class="value" x="664.0" y="176.2">138</text>
 <text class="tick" x="56.0" y="242" text-anchor="start">Nov 7</text>
-<text class="tick" x="654.0" y="242" text-anchor="end">Dec 18</text>
+<text class="tick" x="654.0" y="242" text-anchor="end">Dec 19</text>
 <text class="title" x="16" y="286">By release</text>
 <text class="sub" x="16" y="304">All-time downloads of each version's files. Before 0.4.0, updates counted as downloads</text>
 <line class="axis" x1="56" x2="724" y1="480.0" y2="480.0"/>
@@ -83,7 +83,7 @@
 <path class="s1" d="M604.8,480 V480.0 Q604.8,477.8 607.0,477.8 H620.5 Q622.8,477.8 622.8,480.0 V480 Z"><title>v0.7.2: 3 downloads</title></path>
 <path class="s2" d="M624.8,480 V473.5 Q624.8,469.5 628.8,469.5 H638.8 Q642.8,469.5 642.8,473.5 V480 Z"><title>v0.7.2: 14 in-app updates</title></path>
 <text class="tick" x="623.8" y="498" text-anchor="middle">0.7.2</text>
-<path class="s1" d="M671.6,480 V377.5 Q671.6,373.5 675.6,373.5 H685.6 Q689.6,373.5 689.6,377.5 V480 Z"><title>v0.7.3: 142 downloads</title></path>
-<path class="s2" d="M691.6,480 V413.5 Q691.6,409.5 695.6,409.5 H705.6 Q709.6,409.5 709.6,413.5 V480 Z"><title>v0.7.3: 94 in-app updates</title></path>
+<path class="s1" d="M671.6,480 V376.8 Q671.6,372.8 675.6,372.8 H685.6 Q689.6,372.8 689.6,376.8 V480 Z"><title>v0.7.3: 143 downloads</title></path>
+<path class="s2" d="M691.6,480 V411.2 Q691.6,407.2 695.6,407.2 H705.6 Q709.6,407.2 709.6,411.2 V480 Z"><title>v0.7.3: 97 in-app updates</title></path>
 <text class="tick" x="690.6" y="498" text-anchor="middle">0.7.3</text>
 </svg>
